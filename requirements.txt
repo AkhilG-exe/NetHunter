@@ -1,0 +1,5 @@
+scapy
+colorama
+flask
+requests
+windows-curses; platform_system=="Windows"
